@@ -56,102 +56,102 @@ The global **Freelance & Contractor Management Software (FMS)** and contingent w
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation engine connecting contractor onboarding forms (`Formbricks`) to `Moov Watchman` sanctions checks, `Documenso` MSA/NDA signing, Slack channel provisioning, and `ERPNext` vendor creation.
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source relational database and back-office portal builder widely used by Vendor Management Offices (VMOs) to maintain vetted contractor directories, rate cards, NDA expirations, and SOW trackers.
 
-- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** [![GitHub_Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
   Modern open-source project and milestone tracking platform enabling distributed teams to assign sprints, track contractor deliverables, and verify acceptance criteria before releasing milestone payments.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite offering Field Service technician dispatch (WorkMarket/Field Nation alternative), project timesheet validation, vendor bills, and double-entry accounting integration.
 
-- **[Cal.com (`calcom/cal.com`)](https://github.com/calcom/cal.com)** [![GitHub stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
+- **[Cal.com (`calcom/cal.com`)](https://github.com/calcom/cal.com)** [![GitHub_Stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
   Open-source scheduling infrastructure for contractor interviews, field-technician dispatch windows, and client-consultant booking workflows.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted open-source document management system with Tesseract OCR and ML auto-tagging—archiving executed contractor agreements, `W-9`/`W-8BEN`/GST certificates, and approved vendor invoices for tax audits.
 
-- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Modular open-source payment orchestration switch written in Rust providing unified multi-processor payouts, smart routing, and automated settlement reconciliation across global payment rails.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Flagship 100% open-source enterprise ERP uniting contractor/supplier portals, Statements of Work (SOWs), milestone purchase orders, timesheet approvals, withholding tax (`TDS` / `1099` tracking), and multi-currency vendor payouts.
 
-- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Leading open-source low-code internal app builder enabling operations teams to launch custom self-service Contractor Portals where freelancers submit invoices, upload deliverables, and track payout status.
 
-- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source data platform and headless CMS used by procurement teams to build custom contractor directories, compliance checklists, and approval workflows.
 
-- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Enterprise-grade open-source Identity and Access Management (IAM) for provisioning, scoping, and revoking SSO/RBAC access for external contractors and temporary vendors.
 
-- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** [![GitHub stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
+- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** [![GitHub_Stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
   Composable open-source commerce engine ideal for building internal talent pools, service marketplaces, escrow milestones, and multi-vendor split payouts.
 
-- **[Budibase (`Budibase/budibase`)](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+- **[Budibase (`Budibase/budibase`)](https://github.com/Budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
   Open-source low-code platform for rapidly building internal contractor onboarding portals, timesheet approval dashboards, and vendor management tools.
 
-- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Lightweight open-source identity provider for managing external contractor authentication, time-bound access policies, and automated offboarding.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   Open-source no-code workflow automation tool for connecting contractor intake forms, invoice approvals, and payout notifications.
 
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   Self-hostable open-source document signing platform for automating Master Services Agreements (MSAs), SOWs, NDAs, and `W-9`/`W-8BEN` tax form sign-offs.
 
-- **[OpenProject (`opf/openproject`)](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
+- **[OpenProject (`opf/openproject`)](https://github.com/opf/openproject)** [![GitHub_Stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
   Open-source project management software with time tracking, cost reporting, and milestone budgeting for external contractor teams.
 
-- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   Open-source DocuSign alternative for executing contractor NDAs, IP assignment clauses, and Statements of Work with full audit trails.
 
-- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Modern open-source conditional form and intake engine powering dynamic contractor onboarding wizards—collecting entity details, tax residency classifications, and skills profiles.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Modern open-source relational spreadsheet-database hybrid combining Excel-compatible and Python formulas with granular ACLs—ideal for tracking contingent workforce budgets, burn rates, and `1099`/withholding thresholds.
 
-- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Feature-rich open-source invoicing, quoting, time-tracking, and vendor/expense management suite featuring a self-service client/vendor portal, recurring retainers, and 40+ payment gateways.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting software for small businesses and freelancers to manage vendor bills, contractor expenses, and multi-currency payments.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Open-source HR and payroll suite supporting contractor onboarding, shift scheduling, expense claims, and timesheet-linked disbursements.
 
-- **[Crater (`crater-invoice/crater`)](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater (`crater-invoice/crater`)](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Clean, lightweight open-source invoicing and expense-tracking web app enabling independent contractors and small agencies to generate standardized, tax-compliant invoices.
 
-- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Lightweight, modular open-source ERP/CRM suite featuring supplier/contractor directories, project time tracking, purchase orders, vendor invoices, and bank payment reconciliation.
 
-- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Industry-standard open-source multi-user time-tracking and contractor billing platform supporting hourly/fixed project rates, multi-currency budgets, manager timesheet approvals, and PDF/CSV invoice exports.
 
-- **[SurveyJS (`surveyjs/survey-library`)](https://github.com/surveyjs/survey-library)** [![GitHub stars](https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white)](https://github.com/surveyjs/survey-library/stargazers)  
+- **[SurveyJS (`surveyjs/survey-library`)](https://github.com/surveyjs/survey-library)** [![GitHub_Stars](https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white)](https://github.com/surveyjs/survey-library/stargazers)  
   Open-source JavaScript form library for embedding custom contractor intake, compliance questionnaires, and vendor feedback forms.
 
-- **[SolidInvoice (`SolidInvoice/SolidInvoice`)](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+- **[SolidInvoice (`SolidInvoice/SolidInvoice`)](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub_Stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
   Simple, self-hosted open-source invoicing application tailored for freelancers, independent consultants, and small agencies.
 
-- **[Cocorico (`Cocolabs-SAS/cocorico`)](https://github.com/Cocolabs-SAS/cocorico)** [![GitHub stars](https://img.shields.io/github/stars/Cocolabs-SAS/cocorico?style=social&color=white)](https://github.com/Cocolabs-SAS/cocorico/stargazers)  
+- **[Cocorico (`Cocolabs-SAS/cocorico`)](https://github.com/Cocolabs-SAS/cocorico)** [![GitHub_Stars](https://img.shields.io/github/stars/Cocolabs-SAS/cocorico?style=social&color=white)](https://github.com/Cocolabs-SAS/cocorico/stargazers)  
   Open-source service marketplace engine ideal for building internal talent pools, contractor availability calendars, and escrow-backed bookings.
 
-- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
+- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
   Essential open-source Go library and microservice for generating, parsing, and validating NACHA ACH direct-deposit files for US contractor payouts.
 
-- **[Moov Watchman (`moov-io/watchman`)](https://github.com/moov-io/watchman)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/watchman?style=social&color=white)](https://github.com/moov-io/watchman/stargazers)  
+- **[Moov Watchman (`moov-io/watchman`)](https://github.com/moov-io/watchman)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/watchman?style=social&color=white)](https://github.com/moov-io/watchman/stargazers)  
   Open-source Go microservice for real-time OFAC sanctions and watchlist screening during contractor onboarding and cross-border payouts.
 
-- **[Moov ISO 20022 (`moov-io/iso20022`)](https://github.com/moov-io/iso20022)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers)  
+- **[Moov ISO 20022 (`moov-io/iso20022`)](https://github.com/moov-io/iso20022)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers)  
   Open-source Go library for formatting and validating international SEPA/SWIFT ISO 20022 payout batches.
 
 ---
